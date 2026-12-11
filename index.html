@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paychatik — Payments that live inside your chats</title>
+<meta name="description" content="Pay bills, top up airtime and data, and split any bill with friends without ever leaving the conversation. Paychatik — chat-native bill payments for Nigeria, with verified Paytags and PIN-protected payments.">
+<meta property="og:title" content="Paychatik — Payments that live inside your chats">
+<meta property="og:description" content="Airtime, data, electricity, cable TV, education and betting — plus splitting any bill with friends, all inside the thread.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/logo.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Paychatik — Payments that live inside your chats">
+<meta name="theme-color" content="#0F6B4C">
+<link rel="icon" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap">
+<style>
+*{box-sizing:border-box}
+html,body{max-width:100%;overflow-x:hidden}
+body{margin:0;font-family:'Inter',system-ui,sans-serif;background:#F1F7F3;color:#13201A}
+.wrap{padding-left:clamp(20px,5vw,48px);padding-right:clamp(20px,5vw,48px)}
+.nav-links{display:flex;align-items:center;gap:clamp(14px,3vw,32px)}
+.svc-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.how-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:28px}
+.compare{display:flex;gap:36px;flex-wrap:wrap;align-items:flex-start}
+img,svg{max-width:100%}
+@media (max-width:860px){
+  .svc-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  h1{font-size:40px!important}
+}
+@media (max-width:640px){
+  .nav-links a:not(.btn-primary){display:none}
+  .how-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .compare > div[style*="width:1px"]{display:none}
+}
+h1,h2,h3,.display{font-family:'Sora',sans-serif}
+a{color:#0F6B4C;text-decoration:none}
+.btn-primary{background:#0F6B4C;color:#fff;border:none;cursor:pointer;font-family:inherit}
+.btn-primary:hover{background:#0B4F38}
+.btn-ghost{border:1.5px solid #D7E6DC;color:#13201A;background:#fff}
+.card{background:#fff;border-radius:22px;box-shadow:0 1px 2px rgba(15,34,25,0.05)}
+.svc{background:#fff;border-radius:18px;padding:24px 20px;border:1px solid #E0ECE4}
+.svc .ic{width:40px;height:40px;border-radius:12px;background:#E7F3EB;display:flex;align-items:center;justify-content:center;margin-bottom:16px}
+details.faq{border-bottom:1px solid #DCE9E0;padding:22px 0}
+details.faq summary{cursor:pointer;font-weight:700;font-size:16px;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary:after{content:'+';font-size:22px;font-weight:400;color:#0F6B4C;flex:none}
+details.faq[open] summary:after{content:'–'}
+details.faq p{margin:14px 0 0;font-size:15px;line-height:1.65;color:#4E5D54}
+.foot-link{font-size:14px;color:#AFC4B7;display:block;margin-bottom:10px}
+.foot-link:hover{color:#fff}
+.pill{display:inline-flex;align-items:center;gap:8px;background:#E7F3EB;border-radius:999px;padding:7px 16px;font-size:13px;font-weight:700;color:#0F6B4C}
+.trust{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:#4E5D54}
+.vs-no{color:#B3443A}
+.vs-yes{color:#0F6B4C}
+.waitlist-form{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;max-width:460px;margin:0 auto}
+.waitlist-input{flex:1 1 240px;padding:16px 20px;border-radius:999px;border:none;font-size:15px;font-family:inherit}
+.waitlist-note{margin-top:14px;font-size:13px;color:#BFE0CC}
+</style>
+</head>
+<body>
+<div style="width:100%;max-width:1280px;margin:0 auto;box-sizing:border-box">
+
+  <div style="display:flex;align-items:center;justify-content:space-between;padding:28px clamp(20px,5vw,48px)">
+    <div style="display:flex;align-items:center;gap:12px">
+      <img src="assets/logo.png" alt="Paychatik" style="width:40px;height:40px;border-radius:12px;flex:none;object-fit:cover">
+      <span class="display" style="font-weight:800;font-size:21px;letter-spacing:-0.3px">Paychatik</span>
+    </div>
+    <div class="nav-links">
+      <a href="#services" style="font-weight:600;font-size:15px;color:#13201A">Services</a>
+      <a href="#how" style="font-weight:600;font-size:15px;color:#13201A">How it works</a>
+      <a href="#faq" style="font-weight:600;font-size:15px;color:#13201A">FAQ</a>
+      <a href="#get" class="btn-primary" style="padding:10px 22px;border-radius:999px;font-weight:700;font-size:15px;text-decoration:none;display:inline-block">Join waitlist</a>
+    </div>
+  </div>
+
+  <div style="display:flex;gap:56px;align-items:center;padding:40px clamp(20px,5vw,48px) 48px;flex-wrap:wrap">
+    <div style="flex:999 1 480px;min-width:0">
+      <div class="pill" style="margin-bottom:22px">
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="#0F6B4C"><circle cx="12" cy="12" r="10"/></svg>
+        Now in early access
+      </div>
+      <h1 style="margin:0 0 22px;font-size:54px;line-height:1.1;font-weight:800;letter-spacing:-1.3px">Payments that live inside your chats.</h1>
+      <p style="margin:0 0 28px;font-size:18px;line-height:1.65;color:#4E5D54;max-width:500px">Pay a bill, top up a line, or split a bill with friends — right where you're already talking. No switching apps, no "sent?"</p>
+      <div style="display:flex;gap:16px;flex-wrap:wrap;align-items:center;margin-bottom:28px">
+        <a href="#get" class="btn-primary" style="padding:16px 32px;border-radius:999px;font-weight:700;font-size:16px;text-decoration:none;display:inline-block">Join the waitlist</a>
+        <a href="#how" class="btn-ghost" style="padding:16px 32px;border-radius:999px;font-weight:700;font-size:16px;text-decoration:none;display:inline-block">See how it works</a>
+      </div>
+      <div style="display:flex;gap:24px;flex-wrap:wrap">
+        <div class="trust"><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" fill="#D4A017"/><path d="M8 12.5l2.5 2.5L16 9" stroke="#13201A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>ID-verified profiles</div>
+        <div class="trust"><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><rect x="5" y="11" width="14" height="9" rx="2" stroke="#0F6B4C" stroke-width="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3" stroke="#0F6B4C" stroke-width="2"/></svg>PIN-protected payments</div>
+        <div class="trust"><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M4 12l5 5L20 6" stroke="#0F6B4C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Instant bill confirmation</div>
+      </div>
+    </div>
+    <div style="flex:1 1 360px;min-width:0;width:100%;display:flex;justify-content:center">
+      <div class="card" style="width:100%;max-width:330px;padding:16px">
+        <div style="display:flex;flex-direction:column;gap:10px">
+          <div style="align-self:flex-start;background:#F1F2F1;padding:10px 14px;border-radius:16px 16px 16px 4px;font-size:13.5px;max-width:78%">DStv don expire again 😩</div>
+          <div class="card" style="align-self:flex-end;max-width:86%;border:1px solid #E0ECE4;padding:14px;box-shadow:none">
+            <div style="font-size:11px;font-weight:700;color:#7C8C82;letter-spacing:0.5px;margin-bottom:6px">CABLE TV • DSTV PREMIUM</div>
+            <div class="display" style="font-size:20px;font-weight:700;margin-bottom:10px">₦29,500</div>
+            <div style="background:#0F6B4C;color:#fff;border-radius:999px;padding:9px 0;text-align:center;font-size:13px;font-weight:700">Pay with PIN →</div>
+          </div>
+          <div style="align-self:flex-end;background:#0F6B4C;color:#fff;padding:11px 14px;border-radius:16px 16px 4px 16px;font-size:13.5px;max-width:78%;font-weight:600">Paid ✓ renewed till next month</div>
+          <div style="align-self:flex-start;background:#F1F2F1;padding:10px 14px;border-radius:16px 16px 16px 4px;font-size:13.5px;max-width:78%">you're a lifesaver, thank you</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="compare" style="margin:8px clamp(20px,5vw,48px) 40px;background:#fff;border:1px solid #E0ECE4;border-radius:24px;padding:36px 40px">
+    <div style="flex:1 1 260px;min-width:220px">
+      <h3 style="margin:0 0 6px;font-size:13px;letter-spacing:1px;color:#8A9A90;text-transform:uppercase">The old way</h3>
+      <div style="display:flex;flex-direction:column;gap:10px;margin-top:14px">
+        <div style="display:flex;gap:10px;align-items:flex-start;font-size:14.5px;color:#4E5D54"><span class="vs-no" style="font-weight:800">✕</span>Leave the chat to open your bank app</div>
+        <div style="display:flex;gap:10px;align-items:flex-start;font-size:14.5px;color:#4E5D54"><span class="vs-no" style="font-weight:800">✕</span>Copy a friend's 10-digit account number</div>
+        <div style="display:flex;gap:10px;align-items:flex-start;font-size:14.5px;color:#4E5D54"><span class="vs-no" style="font-weight:800">✕</span>Screenshot the receipt and send it back</div>
+      </div>
+    </div>
+    <div style="width:1px;align-self:stretch;background:#E0ECE4"></div>
+    <div style="flex:1 1 260px;min-width:220px">
+      <h3 style="margin:0 0 6px;font-size:13px;letter-spacing:1px;color:#0F6B4C;text-transform:uppercase">With Paychatik</h3>
+      <div style="display:flex;flex-direction:column;gap:10px;margin-top:14px">
+        <div style="display:flex;gap:10px;align-items:flex-start;font-size:14.5px;color:#13201A"><span class="vs-yes" style="font-weight:800">✓</span>Pay right where the conversation is happening</div>
+        <div style="display:flex;gap:10px;align-items:flex-start;font-size:14.5px;color:#13201A"><span class="vs-yes" style="font-weight:800">✓</span>Add a Paytag like @ada.o to split with them</div>
+        <div style="display:flex;gap:10px;align-items:flex-start;font-size:14.5px;color:#13201A"><span class="vs-yes" style="font-weight:800">✓</span>The confirmation stays in the thread, automatically</div>
+      </div>
+    </div>
+  </div>
+
+  <div id="services" style="padding:16px clamp(20px,5vw,48px) 24px">
+    <h2 style="margin:0 0 6px;font-size:28px;font-weight:800">One app for everything you already pay for</h2>
+    <p style="margin:0 0 28px;font-size:16px;color:#4E5D54">No new accounts to open — top up, or split a bill with friends, then get back to the conversation.</p>
+    <div class="svc-grid">
+      <div class="svc"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20l1.3-5.1A8.5 8.5 0 1 1 21 11.5Z" stroke="#0F6B4C" stroke-width="2" stroke-linejoin="round"/></svg></div><h3 style="margin:0 0 6px;font-size:16px;font-weight:700">Chat payments &amp; splits</h3><p style="margin:0;font-size:13.5px;color:#4E5D54">Request, pay and split bills inside the thread.</p></div>
+      <div class="svc"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><rect x="6" y="2" width="12" height="20" rx="2" stroke="#0F6B4C" stroke-width="2"/><path d="M10 18h4" stroke="#0F6B4C" stroke-width="2" stroke-linecap="round"/></svg></div><h3 style="margin:0 0 6px;font-size:16px;font-weight:700">Airtime top-up</h3><p style="margin:0;font-size:13.5px;color:#4E5D54">MTN, Airtel, Glo and 9mobile, instantly.</p></div>
+      <div class="svc"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M5 12.5a10 10 0 0 1 14 0M8 15.5a6 6 0 0 1 8 0" stroke="#0F6B4C" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="18.5" r="1.4" fill="#0F6B4C"/></svg></div><h3 style="margin:0 0 6px;font-size:16px;font-weight:700">Data bundles</h3><p style="margin:0;font-size:13.5px;color:#4E5D54">Daily, weekly or monthly plans, any network.</p></div>
+      <div class="svc"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z" stroke="#0F6B4C" stroke-width="2" stroke-linejoin="round"/></svg></div><h3 style="margin:0 0 6px;font-size:16px;font-weight:700">Electricity bills</h3><p style="margin:0;font-size:13.5px;color:#4E5D54">Prepaid and postpaid, all major discos.</p></div>
+      <div class="svc"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><rect x="3" y="4" width="18" height="13" rx="2" stroke="#0F6B4C" stroke-width="2"/><path d="M8 21h8M12 17v4" stroke="#0F6B4C" stroke-width="2" stroke-linecap="round"/></svg></div><h3 style="margin:0 0 6px;font-size:16px;font-weight:700">Cable TV</h3><p style="margin:0;font-size:13.5px;color:#4E5D54">DStv, GOtv and Startimes subscriptions.</p></div>
+      <div class="svc"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 3 3 7l9 4 9-4-9-4Z" stroke="#0F6B4C" stroke-width="2" stroke-linejoin="round"/><path d="M3 12l9 4 9-4M3 17l9 4 9-4" stroke="#0F6B4C" stroke-width="2" stroke-linejoin="round"/></svg></div><h3 style="margin:0 0 6px;font-size:16px;font-weight:700">Education payments</h3><p style="margin:0;font-size:13.5px;color:#4E5D54">WAEC, JAMB and school fee payments.</p></div>
+      <div class="svc"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="#0F6B4C" stroke-width="2"/><circle cx="9" cy="9" r="1.1" fill="#0F6B4C"/><circle cx="15" cy="9" r="1.1" fill="#0F6B4C"/><circle cx="9" cy="15" r="1.1" fill="#0F6B4C"/><circle cx="15" cy="15" r="1.1" fill="#0F6B4C"/></svg></div><h3 style="margin:0 0 6px;font-size:16px;font-weight:700">Betting wallets</h3><p style="margin:0;font-size:13.5px;color:#4E5D54">Fund your betting account in seconds.</p></div>
+      <div class="svc"><div class="ic"><span style="font-size:19px;font-weight:800;color:#0F6B4C">@</span></div><h3 style="margin:0 0 6px;font-size:16px;font-weight:700">Paytag profile</h3><p style="margin:0;font-size:13.5px;color:#4E5D54">Friends find you by @handle to add you to a split — no swapping bank account numbers with each other.</p></div>
+    </div>
+  </div>
+
+  <div id="how" style="margin:24px clamp(20px,5vw,48px) 24px">
+    <h2 style="margin:0 0 20px;font-size:24px;font-weight:800">Three steps, start to finish</h2>
+    <div class="how-grid">
+      <div class="card" style="padding:28px">
+        <div style="width:40px;height:40px;border-radius:12px;background:#E7F3EB;display:flex;align-items:center;justify-content:center;margin-bottom:16px;font-weight:800;color:#0F6B4C">1</div>
+        <h3 style="margin:0 0 8px;font-size:17px;font-weight:700">Open the chat</h3>
+        <p style="margin:0;font-size:14px;color:#4E5D54;line-height:1.6">A friend, a group, or a bill — the request shows up right there.</p>
+      </div>
+      <div class="card" style="padding:28px">
+        <div style="width:40px;height:40px;border-radius:12px;background:#E7F3EB;display:flex;align-items:center;justify-content:center;margin-bottom:16px;font-weight:800;color:#0F6B4C">2</div>
+        <h3 style="margin:0 0 8px;font-size:17px;font-weight:700">Confirm with your PIN</h3>
+        <p style="margin:0;font-size:14px;color:#4E5D54;line-height:1.6">One tap, one PIN to confirm — then the bill is paid straight through to the provider, and the receipt lands back in the thread automatically.</p>
+      </div>
+      <div class="card" style="padding:28px">
+        <div style="width:40px;height:40px;border-radius:12px;background:#E7F3EB;display:flex;align-items:center;justify-content:center;margin-bottom:16px;font-weight:800;color:#0F6B4C">3</div>
+        <h3 style="margin:0 0 8px;font-size:17px;font-weight:700">Done, in the thread</h3>
+        <p style="margin:0;font-size:14px;color:#4E5D54;line-height:1.6">The receipt stays in the conversation — nothing to forward.</p>
+      </div>
+    </div>
+  </div>
+
+  <div id="security" style="margin:24px clamp(20px,5vw,48px) 24px;background:#0E1F17;border-radius:28px;padding:48px;display:flex;align-items:center;gap:32px;flex-wrap:wrap">
+    <div style="width:56px;height:56px;border-radius:50%;background:#0F6B4C;display:flex;align-items:center;justify-content:center;flex:none">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none"><rect x="5" y="11" width="14" height="9" rx="2" stroke="#fff" stroke-width="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3" stroke="#fff" stroke-width="2"/></svg>
+    </div>
+    <div style="flex:999 1 320px;min-width:0">
+      <h3 style="margin:0 0 8px;color:#fff;font-size:20px;font-weight:800">Your PIN is never stored, only its hash</h3>
+      <p style="margin:0;color:#A9C2B2;font-size:15px;max-width:560px">Every payment is confirmed with your own transaction PIN, and every verified profile carries a gold badge earned through real identity checks.</p>
+    </div>
+  </div>
+
+  <div id="faq" style="padding:40px clamp(20px,5vw,48px) 56px;max-width:860px">
+    <h2 style="margin:0 0 28px;font-size:28px;font-weight:800">Frequently asked questions</h2>
+    <details class="faq" open><summary>What exactly can I pay for with Paychatik?<span></span></summary><p>Airtime top-ups and data bundles for all major Nigerian networks, electricity bills, cable TV subscriptions (DStv, GOtv, Startimes), education payments (WAEC, JAMB, school fees), and betting wallet funding — plus splitting any of these with friends in a group chat.</p></details>
+    <details class="faq"><summary>How is this different from my bank app?<span></span></summary><p>Paying a bill the normal way means leaving the conversation, opening your bank app, finding the biller, entering the amount, then coming back to say it's done. Splitting one with a friend normally means leaving the conversation too, to swap their account number first. Paychatik keeps the bill, the request, and the confirmation in the same thread — no detour either way.</p></details>
+    <details class="faq"><summary>What's a Paytag?<span></span></summary><p>Your own @handle, like @ada.o, that replaces swapping a friend's 10-digit account number — friends search it to add you to a split. Paying a biller like DStv or your disco still needs that biller's own account number (your smartcard or meter number) — Paychatik can't remove that step, only the one between you and a friend.</p></details>
+    <details class="faq"><summary>How do you verify who I'm talking to?<span></span></summary><p>Verified profiles carry a gold badge after ID verification. If someone without a badge asks you to pay, we flag it before you confirm.</p></details>
+    <details class="faq"><summary>Where does my transaction PIN live?<span></span></summary><p>You set a 4-digit PIN on your device, but it's checked on our server — we store only a salted hash of it, never the number itself. Every payment, a bill, a top-up or a split, asks for it to confirm.</p></details>
+    <details class="faq"><summary>Can I split a bill with a group?<span></span></summary><p>Yes — request money from several people in a group chat, see who's paid and who hasn't, and nudge the rest without leaving the thread.</p></details>
+    <details class="faq"><summary>Are there hidden fees?<span></span></summary><p>No markup is added on top of what the biller itself charges. Any fee that applies is shown clearly before you confirm with your PIN — never after.</p></details>
+    <details class="faq"><summary>Is Paychatik live on the App Store or Play Store yet?<span></span></summary><p>We're in early access. Join the waitlist on this page and we'll let you know the moment your invite is ready.</p></details>
+    <details class="faq"><summary>What happens if a bill payment fails?<span></span></summary><p>A failed data, airtime, electricity or TV payment is marked failed right away — nothing is deducted for it — and support is one message away.</p></details>
+  </div>
+
+  <div id="get" style="text-align:center;margin:0 clamp(20px,5vw,48px) 72px;background:#0F6B4C;border-radius:32px;padding:56px clamp(20px,5vw,48px)">
+    <h2 style="margin:0 0 16px;font-size:36px;font-weight:800;letter-spacing:-0.8px;color:#fff">Your friends are already texting about bills.</h2>
+    <p style="margin:0 0 32px;font-size:17px;color:#D7EEDF">Might as well pay them there too.</p>
+    <form id="waitlist-form" class="waitlist-form">
+      <input id="waitlist-email" class="waitlist-input" type="email" required placeholder="you@email.com" aria-label="Email address">
+      <button type="submit" style="padding:16px 32px;border-radius:999px;font-weight:700;font-size:16px;background:#fff;color:#0F6B4C;border:none;cursor:pointer;font-family:inherit">Join the waitlist</button>
+    </form>
+    <p id="waitlist-note" class="waitlist-note">We'll only email you when your invite is ready — no spam.</p>
+  </div>
+
+  <div class="foot-grid" style="border-top:1px solid #DCE9E0;border-radius:32px 32px 0 0;background:#0E1F17;padding:40px clamp(20px,5vw,48px);margin:0 clamp(20px,5vw,48px)">
+    <div>
+      <div style="display:flex;align-items:center;gap:10px;margin-bottom:12px">
+        <img src="assets/logo.png" alt="Paychatik" style="width:30px;height:30px;border-radius:9px;object-fit:cover">
+        <span class="display" style="font-weight:800;font-size:16px;color:#fff">Paychatik</span>
+      </div>
+      <p style="margin:0;font-size:13.5px;color:#AFC4B7;max-width:260px">Chat-native payments for Nigeria — bills and top-ups without leaving the conversation.</p>
+    </div>
+    <div>
+      <h4 style="margin:0 0 12px;font-size:13px;text-transform:uppercase;letter-spacing:0.5px;color:#6E8578">Services</h4>
+      <a class="foot-link" href="#services">Airtime &amp; Data</a>
+      <a class="foot-link" href="#services">Electricity &amp; Cable TV</a>
+      <a class="foot-link" href="#services">Education &amp; Betting</a>
+    </div>
+    <div>
+      <h4 style="margin:0 0 12px;font-size:13px;text-transform:uppercase;letter-spacing:0.5px;color:#6E8578">Company</h4>
+      <a class="foot-link" href="https://claude.ai/artifact/Ciz6h3ZFkCd94kizWBU46o" target="_blank" rel="noopener">Privacy policy</a>
+      <a class="foot-link" href="https://claude.ai/artifact/EEahA5Ttk9xtvLyRdS6MD4" target="_blank" rel="noopener">Terms of use</a>
+      <a class="foot-link" href="mailto:hello@paychatik.com">hello@paychatik.com</a>
+    </div>
+    <div>
+      <h4 style="margin:0 0 12px;font-size:13px;text-transform:uppercase;letter-spacing:0.5px;color:#6E8578">Follow us</h4>
+      <a class="foot-link" href="https://instagram.com/paychatik" target="_blank" rel="noopener" style="display:flex;align-items:center;gap:8px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="5" stroke="#AFC4B7" stroke-width="2"/><circle cx="12" cy="12" r="4" stroke="#AFC4B7" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.2" fill="#AFC4B7"/></svg>Instagram</a>
+      <a class="foot-link" href="https://x.com/paychatik" target="_blank" rel="noopener" style="display:flex;align-items:center;gap:8px"><svg width="16" height="16" viewBox="0 0 24 24" fill="#AFC4B7"><path d="M18.9 2H22l-7.4 8.4L23 22h-6.6l-5.2-6.8L5.3 22H2.2l7.9-9L2 2h6.8l4.7 6.2L18.9 2zm-1.2 18h1.8L7.4 3.9H5.5L17.7 20z"/></svg>X (Twitter)</a>
+    </div>
+  </div>
+  <div style="background:#0E1F17;margin:0 clamp(20px,5vw,48px);padding:0 clamp(20px,5vw,48px) 32px;font-size:13px;color:#6E8578">© 2026 Paychatik. All rights reserved.</div>
+
+</div>
+<script>
+// No backend is wired up yet — this just confirms the submission in the
+// page itself (and keeps a local copy in this browser's storage) so the
+// page is fully functional to demo today. Swap this for a real write to
+// Firestore (the same project the app already uses) to actually collect
+// signups.
+document.getElementById('waitlist-form').addEventListener('submit', function (e) {
+  e.preventDefault();
+  var email = document.getElementById('waitlist-email').value.trim();
+  var note = document.getElementById('waitlist-note');
+  if (!email) return;
+  try {
+    var key = 'paychatik_waitlist';
+    var list = JSON.parse(localStorage.getItem(key) || '[]');
+    list.push({ email: email, at: new Date().toISOString() });
+    localStorage.setItem(key, JSON.stringify(list));
+  } catch (err) {}
+  note.textContent = "You're on the list — we'll email " + email + " the moment your invite is ready.";
+  document.getElementById('waitlist-email').value = '';
+});
+</script>
+</body>
+</html>

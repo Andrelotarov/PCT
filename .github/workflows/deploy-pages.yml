@@ -1,0 +1,52 @@
+name: Deploy Landing Page (GitHub Pages)
+
+# Auto-deploys on every push to main (plus a manual "Run workflow" button
+# for any other time you want to republish without changing anything).
+# Needs no secrets -- GitHub Pages' own actions/deploy-pages action
+# authenticates with the workflow's own built-in GITHUB_TOKEN, scoped by
+# the "permissions" block below.
+#
+# CNAME tells GitHub Pages which custom domain (paychatik.com) to serve
+# this under, once that domain's DNS is pointed at GitHub Pages -- see
+# the repo's Settings -> Pages screen for the exact records to add at
+# your registrar once this has deployed at least once.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+        with:
+          # Pages isn't enabled yet for this repo -- let the action turn it
+          # on (build type "GitHub Actions") instead of failing with "Get
+          # Pages site failed: Not Found". Only matters on the very first
+          # run; harmless once Pages is already on.
+          enablement: true
+
+      - name: Upload the site as the Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
